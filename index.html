@@ -1,31 +1,24 @@
-<!DOCTYPE html>
-<html><head><meta charset="UTF-8">
+<!DOCTYPE html><html><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Happy Birthday Zain Ali</title>
 <style>
-body{margin:0;background:radial-gradient(circle at top,#5b2a86,#160a2e 70%);color:white;text-align:center;font-family:Arial;padding:30px 15px}
+body{margin:0;background:radial-gradient(circle at top,#2b1055,#000);color:#fff;text-align:center;font-family:Arial;padding:30px 15px}
 h1{font-size:45px}h1 span{color:#ffd700}
 .cake{font-size:90px}
-button{background:linear-gradient(45deg,#ff416c,#ffd700);border:0;color:white;padding:16px 30px;border-radius:40px;font-size:19px;font-weight:bold}
-img{width:45%;height:220px;object-fit:cover;border-radius:20px;border:3px solid gold;margin:5px}
-#count{font-size:22px;color:#ffd700;margin:20px;font-weight:bold}
+button{background:linear-gradient(45deg,#ff416c,#ff4b2b);color:#fff;border:0;padding:15px 30px;font-size:18px;border-radius:30px}
+img{width:45%;height:220px;object-fit:cover;border-radius:15px;margin:5px;border:3px solid #ffd700}
+#count{font-size:22px;color:#ffd700;margin:20px}
 </style></head><body>
-<p style="color:#ffd700;letter-spacing:4px">✨ A SPECIAL DAY ✨</p>
+<p style="color:#ffd700;letter-spacing:4px">✨ SPECIAL DAY ✨</p>
 <h1>Happy Birthday<br><span>Zain Ali</span></h1>
 <p>📅 2 January</p><div class="cake">🎂</div>
-<p>Allah tumhein lambi umar, achi sehat aur har qadam par kamyabi de. Tum sirf dost nahi, bhai ho. Hamesha muskurate raho! ❤️</p>
+<p>Allah tumhein lambi umar, achi sehat aur har khushi de. Ameen 🤲</p>
 <div id="count"></div>
-<button onclick="document.getElementById('m').innerHTML='🎉 Happy Birthday Zain Ali! Party pakki? 🥳'">🎁 Surprise Ke Liye Dabao</button>
-<p id="m" style="color:#ffd700;font-size:22px;font-weight:bold"></p>
+<button onclick="document.getElementById('m').style.display='block'">🎁 Surprise Dabao</button>
+<p id="m" style="color:#ffd700;font-size:22px;display:none">🎉 Zain Bhai, tum sab se best ho! ❤️</p>
 <h2 style="color:#ffd700">📸 Hamari Yaadein</h2>
-<img src="photo1.jpg"><img src="photo2.jpg">
-<img src="photo3.jpg"><img src="photo4.jpg">
-<img src="photo5.jpg"><img src="photo6.jpg">
-<p>Made with ❤️ by Aetsam</p>
+<img src="Snapchat-2130673555.jpg"><img src="IMG_0358.JPG">
 <script>
-setInterval(()=>{let n=new Date(),t=new Date(n.getFullYear(),0,2);
-if(n>t)t=new Date(n.getFullYear()+1,0,2);
-let d=t-n;document.getElementById('count').innerHTML=
-Math.floor(d/86400000)+' Din '+Math.floor(d/3600000)%24+' Ghantay '+
-Math.floor(d/60000)%60+' Minute '+Math.floor(d/1000)%60+' Second';},1000);
+let d=new Date(new Date().getFullYear(),0,2);if(d<new Date())d.setFullYear(d.getFullYear()+1);
+setInterval(()=>{let x=d-new Date();document.getElementById('count').innerHTML='⏳ Birthday mein: '+Math.floor(x/864e5)+' din baaki'},1000);
 </script></body></html>
