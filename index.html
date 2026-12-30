@@ -3,10 +3,11 @@
 <title>Happy Birthday Zain Ali</title>
 <style>
 body{margin:0;background:radial-gradient(circle at top,#2b1055,#000);color:#fff;text-align:center;font-family:Arial;padding:30px 15px}
-h1{font-size:45px}h1 span{color:#ffd700}
+h1{font-size:45px}h1 span,h2{color:#ffd700}
 .cake{font-size:90px}
-button{background:linear-gradient(45deg,#ff416c,#ff4b2b);color:#fff;border:0;padding:15px 30px;font-size:18px;border-radius:30px}
+button{background:linear-gradient(45deg,#ff416c,#ff4b2b);color:#fff;border:0;padding:15px 30px;font-size:18px;border-radius:30px;margin:8px}
 img{width:45%;height:220px;object-fit:cover;border-radius:15px;margin:5px;border:3px solid #ffd700}
+.box{display:none;background:#ffffff15;border:1px solid #ffd700;border-radius:20px;padding:25px 15px;margin:30px 0;font-size:19px;line-height:1.7}
 #count{font-size:22px;color:#ffd700;margin:20px}
 </style></head><body>
 <p style="color:#ffd700;letter-spacing:4px">✨ SPECIAL DAY ✨</p>
@@ -14,11 +15,61 @@ img{width:45%;height:220px;object-fit:cover;border-radius:15px;margin:5px;border
 <p>📅 2 January</p><div class="cake">🎂</div>
 <p>Allah tumhein lambi umar, achi sehat aur har khushi de. Ameen 🤲</p>
 <div id="count"></div>
-<button onclick="document.getElementById('m').style.display='block'">🎁 Surprise Dabao</button>
-<p id="m" style="color:#ffd700;font-size:22px;display:none">🎉 Zain Bhai, tum sab se best ho! ❤️</p>
-<h2 style="color:#ffd700">📸 Hamari Yaadein</h2>
+<h2>📸 Hamari Yaadein</h2>
 <img src="Snapchat-2130673555.jpg"><img src="IMG_0358.JPG">
+
+<div class="box" id="game" style="display:block">
+<h2>🎮 Choti Si Game</h2>
+<p>Is button ko <b>10 bar</b> click karo, phir aage kuch aayega 😏</p>
+<button onclick="tap()">👆 Click Karo</button>
+<p id="num">0 / 10</p>
+<p id="great" style="color:#ffd700;font-size:26px"></p>
+<button id="b1" style="display:none" onclick="show('dua')">Aage Chalo ➡️</button>
+</div>
+
+<div class="box" id="dua">
+<h2>🤲 Meri Duayein</h2>
+<p>Allah tumhein hamesha khush rakhe, har mushkil se bachaye, rizq mein barkat de aur jo dil mein hai wo sab mile. Ameen.</p>
+<button onclick="show('best')">Aage Chalo ➡️</button>
+</div>
+
+<div class="box" id="best">
+<h2>👑 Tum Best Kyun Ho?</h2>
+<p>⭐ Hamesha sath kharay hotay ho<br>⭐ Baat sunte ho, judge ni karte<br>⭐ Mushkil waqt mein sab se pehle aate ho<br>⭐ Tumhari dosti matlab sukoon</p>
+<button onclick="show('quiz')">Aage Chalo ➡️</button>
+</div>
+
+<div class="box" id="quiz">
+<h2>❓ Sawal Jawab</h2>
+<p><b>Aetsam ka best friend kon hai?</b></p>
+<button onclick="ans('Galat 😂 Dobara socho')">Koi Aur</button>
+<button onclick="ans('Bilkul sahi! Zain Ali 😎❤️')">Zain Ali</button>
+<p id="a1" style="color:#ffd700"></p>
+<p><b>Aetsam ko zyada kya pasand hai?</b></p>
+<button onclick="chai()">☕ Chai</button>
+<button onclick="coffee()">Coffee</button>
+<p id="a2" style="color:#ffd700;font-size:24px"></p>
+<button id="b2" style="display:none" onclick="show('last')">Last Page ➡️</button>
+</div>
+
+<div class="box" id="last">
+<h2>❤️ Last Baat</h2>
+<p>Tum dost ni, <b>Bhai</b> ho.<br><br>
+Socha ni tha itni dosti gehri hogi, ab to families bhi ek dusre ko janti hain.<br><br>
+Mujhy sab pta hai, magar mein itna bolta ya batata ni hun.<br>
+Baaki mein ab kuch ni kahun ga...<br><br>
+<b style="color:#ffd700;font-size:24px">You are the best person, and you are znani, ok? 😎</b></p>
+</div>
+
 <script>
+let c=0;
+function tap(){c++;document.getElementById('num').innerHTML=c+' / 10';
+if(c>=10){document.getElementById('great').innerHTML='😂 Kuty, you are great! ❤️';
+document.getElementById('b1').style.display='inline-block'}}
+function show(id){let e=document.getElementById(id);e.style.display='block';e.scrollIntoView({behavior:'smooth'})}
+function ans(t){document.getElementById('a1').innerHTML=t}
+function chai(){document.getElementById('a2').innerHTML='Wah Bhai Wah! 😍☕';document.getElementById('b2').style.display='inline-block'}
+function coffee(){document.getElementById('a2').innerHTML='Lanat 😂';document.getElementById('b2').style.display='inline-block'}
 let d=new Date(new Date().getFullYear(),0,2);if(d<new Date())d.setFullYear(d.getFullYear()+1);
 setInterval(()=>{let x=d-new Date();document.getElementById('count').innerHTML='⏳ Birthday mein: '+Math.floor(x/864e5)+' din baaki'},1000);
 </script></body></html>
